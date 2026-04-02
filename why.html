@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="favicon.png" type="image/png" sizes="64x64" />
+  <meta charset="UTF-8" />
+  <title>Airceleo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Airceleo is a human-powered logistics platform that connects people who want to send meaningful items with travelers already going there. Moving What Matters." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="airceleo.css" />
+  <style>
+html {
+  overflow-y: scroll;  /* keeps width consistent */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+    :root {
+      --navy: #0d2c54;
+      --navy-soft: #123b70;
+      --sky: #76b4d6;
+      --accent: #d8901f;
+      --bg-soft: #f5f8ff;
+      --bg-soft2: #fff7ea;
+      --text-main: #0d2c54;
+      --text-muted: #5f6d7a;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-soft: 0 18px 35px rgba(13, 44, 84, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: var(--text-main);
+  /* SAME gradient everywhere, full page */
+  background: linear-gradient(180deg, #cfe9ff 0%, #f4faff 35%, #fff4e6 100%);`r`n      background-attachment: fixed;
+  scroll-behavior: smooth;
+}
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    section {
+      padding: 70px 0;
+    }
+
+    .section-heading {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--navy);
+    }
+
+    .section-subheading {
+      max-width: 640px;
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+
+    /* HERO */
+
+    .hero {
+  padding-top: 80px;
+  background: transparent;  /* let the page background show through */
+  border-bottom: 4px solid var(--accent);
+}
+
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 4.5vw, 3.2rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--navy);
+    }
+
+    .hero-highlight {
+      color: var(--accent);
+    }
+
+    .hero-text {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 480px;
+      margin-bottom: 24px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      background: rgba(118, 180, 214, 0.16);
+      color: var(--navy-soft);
+      border: 1px solid rgba(118, 180, 214, 0.4);
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .btn-primary {
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--navy), var(--sky));
+      color: white;
+      font-size: 0.95rem;
+      font-weight: 500;
+      border: none;
+      box-shadow: var(--shadow-soft);
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: var(--navy);
+      font-size: 0.9rem;
+      border: 2px solid var(--accent);
+      cursor: pointer;
+    }
+
+    .hero-footnote {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .hero-card {
+      background: linear-gradient(135deg, #ffffff, #f5f8ff);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+    }
+
+    .hero-card-title {
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 6px;
+      color: var(--navy);
+    }
+
+    .hero-card-text {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .hero-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.78rem;
+    }
+
+    .hero-pill {
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: white;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      color: #111827;
+    }
+
+    /* Why cards */
+
+    .why-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 32px;
+    }
+
+    .why-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .why-card {
+      background: linear-gradient(135deg, #0d2c54, #1d4ed8);
+      border-radius: 22px;
+      padding: 22px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 18px 36px rgba(15, 23, 42, 0.28);
+    }
+
+    .why-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+    }
+
+    .why-icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .why-card h3 {
+      font-size: 1.02rem;
+      color: #ffffff;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .why-card p {
+      font-size: 0.92rem;
+      color: rgba(226, 232, 240, 0.92);
+      line-height: 1.6;
+    }
+
+    .why-promise {
+      margin: 28px 0 20px;
+      padding: 22px 24px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(240, 248, 255, 0.9));
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      box-shadow: 0 16px 30px rgba(15, 23, 42, 0.1);
+      text-align: center;
+    }
+
+    .why-promise strong {
+      display: block;
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .why-promise-bullets {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+
+    .why-promise-bullets span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(14, 165, 233, 0.12);
+      border: 1px solid rgba(14, 165, 233, 0.25);
+    }
+
+    .why-promise-bullets svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      display: block;
+    }
+
+    .trust-stack {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin: 16px 0 22px;
+    }
+
+    .trust-badge {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 12px 14px;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .trust-badge-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      background: rgba(29, 78, 216, 0.22);
+      color: #ffffff;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .trust-badge-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .why-extras {
+      margin-top: 22px;
+      background: linear-gradient(135deg, rgba(223, 240, 255, 0.9), rgba(233, 245, 255, 0.95));
+      border-radius: 26px;
+      padding: 26px 24px;
+      box-shadow:
+        0 26px 60px rgba(15, 23, 42, 0.12),
+        0 0 0 1px rgba(14, 165, 233, 0.18);
+    }
+
+    .trust-badge strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .trust-badge span {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Section backgrounds */
+
+    #how {
+      background: linear-gradient(135deg, #ffffff, #f0f7ff);
+      border-top: 4px solid var(--sky);
+    }
+
+    #who {
+      background: linear-gradient(135deg, #ffffff, #fff8ec);
+      border-top: 4px solid var(--accent);
+    }
+
+    #why {
+      background: transparent;
+      border-top: none;
+    }
+
+    #vision {
+      background: linear-gradient(135deg, #fff8e6, #fff3d2);
+      border-top: 4px solid var(--accent);
+    }
+
+    /* Pills */
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      font-size: 0.85rem;
+      justify-content: center;
+    }
+
+    .pill {
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #f59e0b, #fb923c);
+      color: #ffffff;
+    }
+
+    /* Capsule wrapper for Why section */
+    .why-capsule {
+      background: linear-gradient(135deg, #dff0ff 0%, #e9f5ff 50%, #f8fbff 100%);
+      border-radius: 28px;
+      padding: 32px 28px;
+      box-shadow:
+        0 30px 80px rgba(15, 23, 42, 0.12),
+        0 0 0 1px rgba(14, 165, 233, 0.2),
+        0 0 36px rgba(14, 165, 233, 0.16);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-capsule::after {
+      content: "";
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      background: linear-gradient(180deg, #cfe9ff 0%, #f4faff 35%, #fff4e6 100%);`r`n      background-attachment: fixed;
+      filter: blur(24px);
+      top: 8%;
+      right: 8%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .why-capsule > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* CTA */
+
+    .cta-box {
+      margin-top: 10px;
+      background: linear-gradient(135deg, var(--navy), var(--sky), var(--accent));
+      border-radius: var(--radius-lg);
+      padding: 30px 24px;
+      text-align: center;
+      color: white;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .cta-title {
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .cta-text {
+      font-size: 0.9rem;
+      opacity: 0.9;
+      margin-bottom: 18px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .page-logo {
+      display: flex;
+      justify-content: center;
+      padding: 30px 0 10px;
+    }
+
+    .page-logo img {
+      width: 90px;
+      height: auto;
+      filter: drop-shadow(0 8px 16px rgba(15, 23, 42, 0.18));
+    }
+
+    .btn-cta-light {
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: white;
+      color: var(--navy);
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-cta-outline {
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: transparent;
+      color: white;
+      border: 1px solid rgba(248, 250, 252, 0.8);
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.3);
+      padding: 18px 0 26px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      background: #ffffff;
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--navy);
+    }
+
+    /* Responsive */
+
+    @media (max-width: 880px) {
+      .hero-inner,
+      .why-cards {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-inner {
+        gap: 32px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      section {
+        padding: 55px 0;
+      }
+
+      .hero {
+        padding-top: 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <header class="navbar">
+  <div class="navbar-container">
+
+    <a href="index.html" class="nav-left">
+      <img src="airceleo-logo.png" alt="Airceleo logo" class="nav-logo" />
+      <div class="nav-brand-text">
+        <span class="brand-name">Airceleo</span>
+        <span class="brand-tagline">Moving What Matters</span>
+      </div>
+    </a>
+
+    <nav class="nav-links">
+      <div class="nav-dropdown">
+        <a href="how.html" class="nav-dropdown-toggle">How it works <span class="nav-caret">v</span></a>
+        <div class="nav-dropdown-menu">
+          <a href="sender.html">
+            <span class="nav-dd-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M3 7l9-4 9 4-9 4-9-4z"></path>
+                <path d="M3 7v10l9 4 9-4V7"></path>
+                <path d="M12 11v10"></path>
+              </svg>
+            </span>
+            <span class="nav-dd-text">
+              <strong>For Senders</strong>
+              <span>Send personal items with travelers already heading your way.</span>
+            </span>
+          </a>
+          <a href="travler.html">
+            <span class="nav-dd-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2v20"></path>
+                <path d="M17 7h-7a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H7"></path>
+              </svg>
+            </span>
+            <span class="nav-dd-text">
+              <strong>For Travelers</strong>
+              <span>Use your extra luggage space to earn on trips you’re already taking.</span>
+            </span>
+          </a>
+          <a href="safety.html">
+            <span class="nav-dd-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 3l8 3v6c0 4.5-3.2 8.6-8 10-4.8-1.4-8-5.5-8-10V6l8-3z"></path>
+              </svg>
+            </span>
+            <span class="nav-dd-text">
+              <strong>Safety &amp; Security</strong>
+              <span>Clarity, choice, and transparency at every step.</span>
+            </span>
+          </a>
+        </div>
+      </div>
+      <a href="who.html">Who it's for</a>
+      <a href="why.html">Why Airceleo</a>
+      <a href="vision.html">Our vision</a>
+    </nav>
+
+    <a href="comingsoon.html" class="nav-cta">Join the movement</a>
+
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="nav-links-mobile" id="mobile-menu">
+      <a href="how.html">How it works</a>
+      <a href="sender.html">For Senders</a>
+      <a href="travler.html">For Travelers</a>
+      <a href="safety.html">Safety &amp; Security</a>
+      <a href="who.html">Who it's for</a>
+      <a href="why.html">Why Airceleo</a>
+      <a href="vision.html">Our vision</a>
+      <a href="comingsoon.html">Join the movement</a>
+    </div>
+
+  </div>
+</header>
+
+
+  <main class="page">
+
+  <section id="why" class="scroll-animate">
+    <div class="why-capsule">
+      <div class="why-header">
+        <h2 class="section-heading">Why Airceleo exists.</h2>
+        <p class="section-subheading">
+          Logistics should feel human. Distance shouldn't erase connection. Airceleo bridges the gap between rigid
+          shipping and uncertainty so what matters moves with care.
+        </p>
+      </div>
+
+      <div class="why-cards">
+        <article class="why-card">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v6l4 2"></path>
+            </svg>
+          </div>
+          <h3>Faster routes</h3>
+          <p>Parcels move on real flights people already take, helping shorten delivery timelines.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 3l8 3v6c0 4.5-3.2 8.6-8 10-4.8-1.4-8-5.5-8-10V6l8-3z"></path>
+            </svg>
+          </div>
+          <h3>Verified and clear</h3>
+          <p>Profiles are verified, item details are visible, and expectations stay aligned from the start.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M21 15a4 4 0 0 1-4 4H7l-4 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path>
+            </svg>
+          </div>
+          <h3>People-first</h3>
+          <p>Every delivery is about who it helps, not just where it goes.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M5 13c0 4 3 7 7 7 5 0 7-4 7-10-3 2-5 2-7 1-2-1-3-2-7-1z"></path>
+            </svg>
+          </div>
+          <h3>Lower impact</h3>
+          <p>Using existing travel helps reduce additional shipping and unnecessary waste.</p>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="why-extras">
+    <div class="why-promise">
+      <strong>We help move what matters&mdash;faster, clearer, more human.</strong>
+      <div class="why-promise-bullets">
+        <span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 7v6l4 2"></path>
+            <circle cx="12" cy="12" r="9"></circle>
+          </svg>
+          Fast routes
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 7l9-4 9 4-9 4-9-4z"></path>
+            <path d="M3 7v10l9 4 9-4V7"></path>
+            <path d="M12 11v10"></path>
+          </svg>
+          Clear details
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 15a4 4 0 0 1-4 4H7l-4 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path>
+          </svg>
+          Human connection
+        </span>
+      </div>
+    </div>
+
+    <div class="trust-stack">
+      <div class="trust-badge">
+        <span class="trust-badge-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 3l8 3v6c0 4.5-3.2 8.6-8 10-4.8-1.4-8-5.5-8-10V6l8-3z"></path>
+          </svg>
+        </span>
+        <div>
+          <strong>Verified profiles</strong>
+          <span>Identity checks keep participants accountable.</span>
+        </div>
+      </div>
+      <div class="trust-badge">
+        <span class="trust-badge-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M8 12h8"></path>
+            <path d="M12 8v8"></path>
+            <circle cx="12" cy="12" r="9"></circle>
+          </svg>
+        </span>
+        <div>
+          <strong>Item details</strong>
+          <span>Upfront info keeps expectations aligned.</span>
+        </div>
+      </div>
+      <div class="trust-badge">
+        <span class="trust-badge-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 12h16"></path>
+            <path d="M14 6l6 6-6 6"></path>
+          </svg>
+        </span>
+        <div>
+          <strong>Opt-in control</strong>
+          <span>Nothing moves forward until both sides agree.</span>
+        </div>
+      </div>
+      <div class="trust-badge">
+        <span class="trust-badge-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M21 15a4 4 0 0 1-4 4H7l-4 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path>
+          </svg>
+        </span>
+        <div>
+          <strong>In-app records</strong>
+          <span>All coordination stays visible in one place.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pill-row">
+      <span class="pill">Built for global families</span>
+      <span class="pill">Powered by real travelers</span>
+      <span class="pill">Trust, transparency, and choice</span>
+    </div>
+  </div>
+
+  
+
+  </main>
+<div class="page-logo"><img src="airceleo-logo.png" alt="Airceleo logo"></div>
+<section class="site-mega-footer">
+  <div class="site-mega-wrap">
+      <div class="site-mega-brand">
+        <h2>Airceleo</h2>
+        <p>Moving What Matters</p>
+      </div>
+      <div class="site-mega-col">
+        <h3>Airceleo</h3>
+        <a class="site-footer-btn" href="who.html">Who it's for</a>
+        <a class="site-footer-btn" href="why.html">Why Airceleo</a>
+        <a class="site-footer-btn" href="vision.html">Our vision</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Quick Links</h3>
+        <a class="site-footer-btn" href="how.html">How it works</a>
+        <a class="site-footer-btn" href="sender.html">For Senders</a>
+        <a class="site-footer-btn" href="travler.html">For Travelers</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Legal</h3>
+        <a class="site-footer-btn" href="terms.html">Terms &amp; Conditions</a>
+        <a class="site-footer-btn" href="privacy.html">Privacy Policy</a>
+        <a class="site-footer-btn" href="refund.html">Refund Policy</a>
+</div>
+      <div class="site-mega-col">
+        <h3>Contact</h3>
+        <button class="site-footer-btn" type="button">contact@airceleo.com</button>
+      </div>
+    </div>
+    <div class="site-mega-bottom">
+      <span>&copy; 2026 Airceleo. All rights reserved.</span>
+    </div>
+  </section>
+<!-- FOOTER -->
+<script src="airceleo.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

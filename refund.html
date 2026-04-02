@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64" />
+  <meta charset="UTF-8" />
+  <title>Airceleo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Airceleo refund policy." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="airceleo.css" />
+  <style>
+    :root {
+      --navy: #0d2c54;
+      --sky: #76b4d6;
+      --accent: #d8901f;
+      --bg-soft: #f5f8ff;
+      --text-main: #0d2c54;
+      --text-muted: #5f6d7a;
+      --shadow-soft: 0 18px 35px rgba(13, 44, 84, 0.18);
+    }
+
+    html, body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background: linear-gradient(180deg, #cfe9ff 0%, #f4faff 35%, #fff4e6 100%);
+      background-attachment: fixed;
+      scroll-behavior: smooth;
+    }
+
+    .policy-hero {
+      max-width: 1100px;
+      margin: 120px auto 20px;
+      padding: 0 20px;
+    }
+
+    .policy-header {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 26px 28px;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .policy-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .policy-title span {
+      display: inline-flex;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      align-items: center;
+      justify-content: center;
+      background: rgba(14, 165, 233, 0.15);
+      color: #0ea5e9;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .policy-title svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .policy-meta {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .policy-wrap {
+      max-width: 1100px;
+      margin: 24px auto 80px;
+      padding: 0 20px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .policy-shell {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 20px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+      display: grid;
+      gap: 16px;
+    }
+
+    .policy-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 20px 22px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      box-shadow: 0 14px 26px rgba(15, 23, 42, 0.08);
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.7s ease-out;
+    }
+
+    .policy-card:nth-of-type(4n + 1) {
+      background: #f0f7ff;
+      border-color: rgba(59, 130, 246, 0.25);
+    }
+
+    .policy-card:nth-of-type(4n + 2) {
+      background: #fff7e6;
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .policy-card:nth-of-type(4n + 3) {
+      background: #f1f9f4;
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .policy-card:nth-of-type(4n + 4) {
+      background: #f6f2ff;
+      border-color: rgba(139, 92, 246, 0.3);
+    }
+
+    .policy-card h3 {
+      font-size: 1.1rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .policy-card p {
+      color: #4b5563;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .policy-card ul,
+    .policy-card ol {
+      margin: 0;
+      padding-left: 18px;
+      color: #4b5563;
+      line-height: 1.7;
+    }
+
+    .policy-card li {
+      margin-bottom: 6px;
+    }
+
+    .policy-note {
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="nav-left">
+        <img src="airceleo-logo.png" alt="Airceleo logo" class="nav-logo" />
+        <div class="nav-brand-text">
+          <span class="brand-name">Airceleo</span>
+          <span class="brand-tagline">Moving What Matters</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <div class="nav-dropdown">
+          <a href="how.html" class="nav-dropdown-toggle">How it works <span class="nav-caret">v</span></a>
+          <div class="nav-dropdown-menu">
+            <a href="sender.html">
+              <span class="nav-dd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 7l9-4 9 4-9 4-9-4z"></path>
+                  <path d="M3 7v10l9 4 9-4V7"></path>
+                  <path d="M12 11v10"></path>
+                </svg>
+              </span>
+              <span class="nav-dd-text">
+                <strong>For Senders</strong>
+                <span>Send personal items with travelers already heading your way.</span>
+              </span>
+            </a>
+            <a href="travler.html">
+              <span class="nav-dd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2v20"></path>
+                  <path d="M17 7h-7a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H7"></path>
+                </svg>
+              </span>
+              <span class="nav-dd-text">
+                <strong>For Travelers</strong>
+                <span>Use your extra luggage space to earn on trips you're already taking.</span>
+              </span>
+            </a>
+            <a href="safety.html">
+              <span class="nav-dd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 3l8 3v6c0 4.5-3.2 8.6-8 10-4.8-1.4-8-5.5-8-10V6l8-3z"></path>
+                </svg>
+              </span>
+              <span class="nav-dd-text">
+                <strong>Safety &amp; Security</strong>
+                <span>Clarity, choice, and transparency at every step.</span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <a href="who.html">Who it's for</a>
+        <a href="why.html">Why Airceleo</a>
+        <a href="vision.html">Our vision</a>
+      </nav>
+
+      <a href="comingsoon.html" class="nav-cta">Join the movement</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links-mobile" id="mobile-menu">
+        <a href="how.html">How it works</a>
+        <a href="sender.html">For Senders</a>
+        <a href="travler.html">For Travelers</a>
+        <a href="safety.html">Safety &amp; Security</a>
+        <a href="who.html">Who it's for</a>
+        <a href="why.html">Why Airceleo</a>
+        <a href="vision.html">Our vision</a>
+        <a href="comingsoon.html">Join the movement</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="policy-hero">
+      <div class="policy-header">
+        <div class="policy-title">
+          <span aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M3 12a9 9 0 0 1 15-6"></path>
+              <path d="M18 3v5h-5"></path>
+              <path d="M21 12a9 9 0 0 1-15 6"></path>
+              <path d="M6 21v-5h5"></path>
+            </svg>
+          </span>
+          Refund Policy
+        </div>
+        <div class="policy-meta">
+          Airceleo <br />
+          Last Updated: [01-11-2026]
+        </div>
+      </div>
+    </section>
+
+    <section class="policy-wrap">
+      <div class="policy-shell">
+      <div class="policy-card">
+        <p>
+          This Refund Policy explains the circumstances under which refunds may be issued in connection with use of the
+          Airceleo platform. Capitalized terms used but not defined here have the meanings assigned in the Terms and
+          Conditions.
+        </p>
+        <p class="policy-note">
+          Airceleo acts solely as a technology platform facilitating coordination between independent users. Airceleo does
+          not provide delivery, transportation, or courier services and does not take custody of items.
+        </p>
+      </div>
+
+      <div class="policy-card">
+        <h3>1. General Principles</h3>
+        <ul>
+          <li>All refunds are discretionary, unless required by applicable law</li>
+          <li>Airceleo does not guarantee refunds for user arrangements</li>
+          <li>Refund eligibility depends on the stage of the arrangement and reason for cancellation</li>
+          <li>Airceleo's decision on refunds is final and binding</li>
+        </ul>
+      </div>
+
+      <div class="policy-card">
+        <h3>2. Types of Payments</h3>
+        <p>Payments on the Platform may include:</p>
+        <ol>
+          <li>Traveler Gratuity (user-to-user, held temporarily by Airceleo)</li>
+          <li>Platform Coordination Fee (paid to Airceleo)</li>
+        </ol>
+        <p>Refund treatment differs for each.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>3. Cancellations by Sender</h3>
+        <p><strong>3.1 Full Refund of Platform Coordination Fee</strong></p>
+        <ul>
+          <li>Payment was initiated but failed or was duplicated</li>
+          <li>The arrangement is cancelled before the Traveler confirms acceptance</li>
+        </ul>
+        <p><strong>3.2 No Refund of Platform Coordination Fee</strong></p>
+        <ul>
+          <li>The Traveler has accepted the arrangement</li>
+          <li>Coordination between users has already occurred</li>
+          <li>The cancellation occurs after initial coordination</li>
+        </ul>
+        <p><strong>3.3 Traveler Gratuity</strong></p>
+        <ul>
+          <li>Returned to the Sender if the arrangement is cancelled before the Traveler begins travel</li>
+          <li>Released to the Traveler if the Traveler has already begun travel or incurred reasonable reliance costs</li>
+        </ul>
+        <p>Airceleo does not assess or verify travel status beyond user declarations.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>4. Cancellations by Traveler</h3>
+        <p><strong>4.1 Before Travel Begins</strong></p>
+        <ul>
+          <li>Traveler gratuity will be returned to the Sender</li>
+          <li>Platform coordination fee may be refunded at Airceleo's discretion</li>
+        </ul>
+        <p><strong>4.2 After Travel Begins</strong></p>
+        <ul>
+          <li>Traveler gratuity may be released to the Traveler</li>
+          <li>Platform coordination fee is non-refundable</li>
+        </ul>
+      </div>
+
+      <div class="policy-card">
+        <h3>5. No-Shows or Failed Coordination</h3>
+        <ul>
+          <li>Airceleo may release the Traveler gratuity based on available information</li>
+          <li>No refund of the platform coordination fee will be issued</li>
+        </ul>
+        <p>Airceleo does not adjudicate factual disputes beyond platform records.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>6. Item Loss, Damage, or Seizure</h3>
+        <p><strong>6.1 General Rule</strong></p>
+        <ul>
+          <li>Lost items</li>
+          <li>Damaged items</li>
+          <li>Seized items</li>
+          <li>Delays</li>
+        </ul>
+        <p>These risks are assumed by users under the Terms &amp; Conditions.</p>
+        <p><strong>6.2 Platform Fee Refund as Goodwill</strong></p>
+        <ul>
+          <li>An arrangement fails due to clear platform misuse</li>
+          <li>Exceptional circumstances exist</li>
+        </ul>
+        <p>Such refunds do not imply liability or fault.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>7. Packaging Responsibility</h3>
+        <ul>
+          <li>Proper packaging</li>
+          <li>Declared value accuracy</li>
+          <li>Fragility protection</li>
+        </ul>
+        <p>
+          Airceleo does not evaluate packaging adequacy and bears no responsibility for damage arising from improper
+          packaging.
+        </p>
+      </div>
+
+      <div class="policy-card">
+        <h3>8. Processing Time</h3>
+        <p>Approved refunds are typically processed within 3-7 business days.</p>
+        <p>Actual credit timelines depend on the payment provider or bank.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>9. Abuse and Fraud</h3>
+        <p>Airceleo reserves the right to:</p>
+        <ul>
+          <li>Deny refunds</li>
+          <li>Suspend or terminate accounts</li>
+          <li>Recover amounts</li>
+        </ul>
+        <p>in cases of suspected abuse, fraud, or policy manipulation.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>10. Policy Updates</h3>
+        <p>
+          Airceleo may update this Refund Policy at any time. Updates take effect upon posting on the Platform. Continued
+          use constitutes acceptance.
+        </p>
+      </div>
+
+      <div class="policy-card">
+        <h3>11. Contact Information</h3>
+        <p>Airceleo </p>
+        <p>Email: contact@airceleo.com</p>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="site-mega-footer">
+    <div class="site-mega-wrap">
+      <div class="site-mega-brand">
+        <h2>Airceleo</h2>
+        <p>Moving What Matters</p>
+      </div>
+      <div class="site-mega-col">
+        <h3>Airceleo</h3>
+        <a class="site-footer-btn" href="who.html">Who it's for</a>
+        <a class="site-footer-btn" href="why.html">Why Airceleo</a>
+        <a class="site-footer-btn" href="vision.html">Our vision</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Quick Links</h3>
+        <a class="site-footer-btn" href="how.html">How it works</a>
+        <a class="site-footer-btn" href="sender.html">For Senders</a>
+        <a class="site-footer-btn" href="travler.html">For Travelers</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Legal</h3>
+        <a class="site-footer-btn" href="terms.html">Terms &amp; Conditions</a>
+        <a class="site-footer-btn" href="privacy.html">Privacy Policy</a>
+        <a class="site-footer-btn" href="refund.html">Refund Policy</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Contact</h3>
+        <button class="site-footer-btn" type="button">contact@airceleo.com</button>
+      </div>
+    </div>
+    <div class="site-mega-bottom">
+      <span>&copy; 2026 Airceleo. All rights reserved.</span>
+    </div>
+  </section>
+  <script src="airceleo.js"></script>
+</body>
+</html>
+

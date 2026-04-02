@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64" />
+  <meta charset="UTF-8" />
+  <title>Airceleo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Airceleo privacy policy." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="airceleo.css" />
+  <style>
+    :root {
+      --navy: #0d2c54;
+      --sky: #76b4d6;
+      --accent: #d8901f;
+      --bg-soft: #f5f8ff;
+      --text-main: #0d2c54;
+      --text-muted: #5f6d7a;
+      --shadow-soft: 0 18px 35px rgba(13, 44, 84, 0.18);
+    }
+
+    html, body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background: linear-gradient(180deg, #cfe9ff 0%, #f4faff 35%, #fff4e6 100%);
+      background-attachment: fixed;
+      scroll-behavior: smooth;
+    }
+
+    .policy-hero {
+      max-width: 1100px;
+      margin: 120px auto 20px;
+      padding: 0 20px;
+    }
+
+    .policy-header {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 26px 28px;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .policy-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .policy-title span {
+      display: inline-flex;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      align-items: center;
+      justify-content: center;
+      background: rgba(14, 165, 233, 0.15);
+      color: #0ea5e9;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .policy-title svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .policy-meta {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .policy-wrap {
+      max-width: 1100px;
+      margin: 24px auto 80px;
+      padding: 0 20px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .policy-shell {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 20px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+      display: grid;
+      gap: 16px;
+    }
+
+    .policy-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 20px 22px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      box-shadow: 0 14px 26px rgba(15, 23, 42, 0.08);
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.7s ease-out;
+    }
+
+    .policy-card.scroll-animate,
+    .policy-card {
+      animation: none;
+    }
+
+    .policy-card:nth-of-type(4n + 1) {
+      background: #f0f7ff;
+      border-color: rgba(59, 130, 246, 0.25);
+    }
+
+    .policy-card:nth-of-type(4n + 2) {
+      background: #fff7e6;
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .policy-card:nth-of-type(4n + 3) {
+      background: #f1f9f4;
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .policy-card:nth-of-type(4n + 4) {
+      background: #f6f2ff;
+      border-color: rgba(139, 92, 246, 0.3);
+    }
+
+    .policy-card h3 {
+      font-size: 1.1rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .policy-card p {
+      color: #4b5563;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .policy-card ul {
+      margin: 0;
+      padding-left: 18px;
+      color: #4b5563;
+      line-height: 1.7;
+    }
+
+    .policy-card li {
+      margin-bottom: 6px;
+    }
+
+    .policy-note {
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="nav-left">
+        <img src="airceleo-logo.png" alt="Airceleo logo" class="nav-logo" />
+        <div class="nav-brand-text">
+          <span class="brand-name">Airceleo</span>
+          <span class="brand-tagline">Moving What Matters</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <div class="nav-dropdown">
+          <a href="how.html" class="nav-dropdown-toggle">How it works <span class="nav-caret">v</span></a>
+          <div class="nav-dropdown-menu">
+            <a href="sender.html">
+              <span class="nav-dd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 7l9-4 9 4-9 4-9-4z"></path>
+                  <path d="M3 7v10l9 4 9-4V7"></path>
+                  <path d="M12 11v10"></path>
+                </svg>
+              </span>
+              <span class="nav-dd-text">
+                <strong>For Senders</strong>
+                <span>Send personal items with travelers already heading your way.</span>
+              </span>
+            </a>
+            <a href="travler.html">
+              <span class="nav-dd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2v20"></path>
+                  <path d="M17 7h-7a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H7"></path>
+                </svg>
+              </span>
+              <span class="nav-dd-text">
+                <strong>For Travelers</strong>
+                <span>Use your extra luggage space to earn on trips you're already taking.</span>
+              </span>
+            </a>
+            <a href="safety.html">
+              <span class="nav-dd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 3l8 3v6c0 4.5-3.2 8.6-8 10-4.8-1.4-8-5.5-8-10V6l8-3z"></path>
+                </svg>
+              </span>
+              <span class="nav-dd-text">
+                <strong>Safety &amp; Security</strong>
+                <span>Clarity, choice, and transparency at every step.</span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <a href="who.html">Who it's for</a>
+        <a href="why.html">Why Airceleo</a>
+        <a href="vision.html">Our vision</a>
+      </nav>
+
+      <a href="comingsoon.html" class="nav-cta">Join the movement</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links-mobile" id="mobile-menu">
+        <a href="how.html">How it works</a>
+        <a href="sender.html">For Senders</a>
+        <a href="travler.html">For Travelers</a>
+        <a href="safety.html">Safety &amp; Security</a>
+        <a href="who.html">Who it's for</a>
+        <a href="why.html">Why Airceleo</a>
+        <a href="vision.html">Our vision</a>
+        <a href="comingsoon.html">Join the movement</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="policy-hero">
+      <div class="policy-header">
+        <div class="policy-title">
+          <span aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 3l7 3v5c0 4.5-3 8.6-7 10-4-1.4-7-5.5-7-10V6l7-3z"></path>
+              <path d="M9.5 12.5l2 2 3.5-4"></path>
+            </svg>
+          </span>
+          Privacy Policy
+        </div>
+        <div class="policy-meta">
+          Airceleo <br />
+          Last Updated: [01-11-2026]
+        </div>
+      </div>
+    </section>
+
+    <section class="policy-wrap">
+      <div class="policy-shell">
+      <div class="policy-card">
+        <p>
+          Airceleo Private Limited ("Airceleo," "Company," "we," "us," or "our") respects your privacy and is committed to
+          protecting the personal information you share with us. This Privacy Policy explains how we collect, use, process,
+          store, and disclose information when you access or use the Airceleo platform, including our website, mobile
+          applications, and related services (collectively, the "Platform").
+        </p>
+        <p class="policy-note">
+          By using the Platform, you consent to the practices described in this Privacy Policy and applicable laws,
+          including the Information Technology Act, 2000 and related rules. If you do not agree with this Policy, please do
+          not use the Platform.
+        </p>
+      </div>
+
+      <div class="policy-card">
+        <h3>1. Who We Are</h3>
+        <p>
+          Airceleo is a technology platform that facilitates personal item coordination between independent users.
+          Airceleo does not provide delivery, courier, logistics, or transportation services and does not take possession
+          or control of items.
+        </p>
+      </div>
+
+      <div class="policy-card">
+        <h3>2. Information We Collect</h3>
+        <p><strong>2.1 Personal Information</strong></p>
+        <ul>
+          <li>Full name</li>
+          <li>Email address</li>
+          <li>Phone number</li>
+          <li>Date of birth</li>
+          <li>Profile photograph</li>
+          <li>Payment-related information (processed by third-party providers)</li>
+        </ul>
+        <p><strong>2.2 Identity Verification Information</strong></p>
+        <p>Airceleo uses third-party identity verification providers, including Persona, to confirm user identity.</p>
+        <ul>
+          <li>Government-issued identification information</li>
+          <li>Selfie or biometric verification (where applicable)</li>
+        </ul>
+        <p>
+          Airceleo does not independently conduct criminal background checks and does not store raw identity documents
+          beyond what is required for verification.
+        </p>
+        <p><strong>2.3 Transaction and Platform Activity Information</strong></p>
+        <ul>
+          <li>User role (Sender or Traveler)</li>
+          <li>User-declared item categories and values</li>
+          <li>Arrangement creation and completion status</li>
+          <li>Payment transaction references</li>
+          <li>Platform activity logs</li>
+        </ul>
+        <p><strong>2.4 Chat and Communications</strong></p>
+        <p>Airceleo provides in-app messaging that is encrypted in transit and at rest using industry-standard security practices.</p>
+        <ul>
+          <li>Messages are protected while being transmitted between devices and servers</li>
+          <li>Messages are stored in encrypted form on our systems</li>
+        </ul>
+        <p>
+          Airceleo does not actively monitor message content. However, message content may be accessible to Airceleo only
+          where technically necessary for system maintenance, security, abuse prevention, or legal compliance.
+        </p>
+        <p>Airceleo may retain limited metadata, including:</p>
+        <ul>
+          <li>Message timestamps</li>
+          <li>Sender and recipient identifiers</li>
+          <li>Delivery status</li>
+        </ul>
+        <p>Users acknowledge that:</p>
+        <ul>
+          <li>Encryption does not prevent recipients from copying, forwarding, or sharing messages</li>
+          <li>Airceleo cannot guarantee confidentiality once information is shared with another user</li>
+        </ul>
+        <p><strong>2.5 Device and Usage Information</strong></p>
+        <ul>
+          <li>Device type and operating system</li>
+          <li>IP address</li>
+          <li>App version</li>
+          <li>Log and diagnostic data</li>
+        </ul>
+        <p><strong>2.6 Location Information</strong></p>
+        <p>
+          Airceleo does not conduct real-time tracking of users or items. Limited location information (such as city or
+          route endpoints) may be voluntarily provided by users to facilitate coordination.
+        </p>
+      </div>
+
+      <div class="policy-card">
+        <h3>3. How We Use Your Information</h3>
+        <ul>
+          <li>Operate and maintain the Platform</li>
+          <li>Verify user identity via third parties</li>
+          <li>Facilitate user coordination and payments</li>
+          <li>Prevent fraud and misuse</li>
+          <li>Communicate service-related updates</li>
+          <li>Improve Platform functionality and security</li>
+        </ul>
+      </div>
+
+      <div class="policy-card">
+        <h3>4. Cookies and Similar Technologies</h3>
+        <p>We use cookies and similar technologies to:</p>
+        <ul>
+          <li>Authenticate sessions</li>
+          <li>Maintain security</li>
+          <li>Store preferences</li>
+          <li>Analyze usage trends</li>
+        </ul>
+        <p>You may manage cookies through your browser settings.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>5. How We Share Information</h3>
+        <p>Airceleo does not sell or rent personal information. Information may be shared only:</p>
+        <ul>
+          <li>With service providers (e.g., Persona, payment processors, cloud infrastructure)</li>
+          <li>Between users as necessary to coordinate arrangements</li>
+          <li>When legally required by law enforcement or regulatory authorities</li>
+          <li>In connection with mergers, acquisitions, or corporate restructuring</li>
+        </ul>
+      </div>
+
+      <div class="policy-card">
+        <h3>6. Data Security</h3>
+        <p>
+          We implement reasonable technical and organizational safeguards to protect your information. However, no system
+          is completely secure. You are responsible for maintaining the confidentiality of your account credentials.
+        </p>
+      </div>
+
+      <div class="policy-card">
+        <h3>7. Data Retention</h3>
+        <p>We retain personal information:</p>
+        <ul>
+          <li>While your account is active</li>
+          <li>As necessary for legal compliance, dispute resolution, and fraud prevention</li>
+        </ul>
+        <p>Certain data may be retained after account closure as required by law.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>8. Your Rights</h3>
+        <p>Subject to applicable law, you may:</p>
+        <ul>
+          <li>Access and update your information</li>
+          <li>Request correction or deletion</li>
+          <li>Request account deactivation</li>
+        </ul>
+        <p>Requests can be submitted via our support contact.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>9. Third-Party Links</h3>
+        <p>The Platform may contain links to third-party services. Airceleo is not responsible for their privacy practices.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>10. Changes to This Privacy Policy</h3>
+        <p>We may update this Policy periodically. Continued use of the Platform constitutes acceptance of changes.</p>
+      </div>
+
+      <div class="policy-card">
+        <h3>11. Contact Information</h3>
+        <p>Airceleo</p>
+        <p>Email: support@airceleo.com</p>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="site-mega-footer">
+    <div class="site-mega-wrap">
+      <div class="site-mega-brand">
+        <h2>Airceleo</h2>
+        <p>Moving What Matters</p>
+      </div>
+      <div class="site-mega-col">
+        <h3>Airceleo</h3>
+        <a class="site-footer-btn" href="who.html">Who it's for</a>
+        <a class="site-footer-btn" href="why.html">Why Airceleo</a>
+        <a class="site-footer-btn" href="vision.html">Our vision</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Quick Links</h3>
+        <a class="site-footer-btn" href="how.html">How it works</a>
+        <a class="site-footer-btn" href="sender.html">For Senders</a>
+        <a class="site-footer-btn" href="travler.html">For Travelers</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Legal</h3>
+        <a class="site-footer-btn" href="terms.html">Terms &amp; Conditions</a>
+        <a class="site-footer-btn" href="privacy.html">Privacy Policy</a>
+        <a class="site-footer-btn" href="refund.html">Refund Policy</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Contact</h3>
+        <button class="site-footer-btn" type="button">contact@airceleo.com</button>
+      </div>
+    </div>
+    <div class="site-mega-bottom">
+      <span>&copy; 2026 Airceleo. All rights reserved.</span>
+    </div>
+  </section>
+
+  <script src="airceleo.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="favicon.png" type="image/png" sizes="64x64" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coming Soon &mdash; Airceleo</title>
+  <link rel="stylesheet" href="airceleo.css" />
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0d2c54, #76b4d6, #d8901f);
+      color: white;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      max-width: 500px;
+    }
+
+    .form-container {
+      margin-top: 25px;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 20px 30px;
+      border-radius: 16px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 18px rgba(0,0,0,0.22);
+    }
+
+    input {
+      width: 250px;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    button {
+      width: 250px;
+      padding: 12px;
+      margin-top: 10px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      background: white;
+      color: #0d2c54;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+
+    button:hover {
+      transform: scale(1.04);
+    }
+
+    a {
+      margin-top: 25px;
+      display: inline-block;
+      padding: 12px 28px;
+      background: white;
+      color: #0d2c54;
+      font-weight: 600;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+
+    a:hover {
+      transform: scale(1.03);
+    }
+
+    .page-logo {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .page-logo img {
+      width: 90px;
+      height: auto;
+      filter: drop-shadow(0 8px 16px rgba(0,0,0,0.18));
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Coming Soon</h1>
+
+  <p>
+  We&rsquo;re putting the finishing touches on this service. Soon, you&rsquo;ll be able to send meaningful personal items
+  across borders with trusted travelers, making distance feel a little smaller.
+</p>
+
+  <!--  - NEW FORM ADDED HERE -->
+  <form action="https://formspree.io/f/xjknoboz" method="POST" class="form-container">
+    <h3 style="margin-bottom: 10px;">Stay Updated</h3>
+
+    <input type="text" name="name" placeholder="Your name" required /><br>
+    <input type="email" name="email" placeholder="Email address" required /><br>
+
+    <button type="submit">Notify Me</button>
+  </form>
+  <!--  - END OF NEW FORM -->
+
+  <a href="index.html">- Back to home</a>
+
+  <div class="page-logo">
+    <img src="airceleo-logo.png" alt="Airceleo logo">
+  </div>
+
+  <script src="airceleo.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

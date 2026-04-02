@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64" />
+  <meta charset="UTF-8" />
+  <title>Airceleo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Airceleo terms and conditions." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="airceleo.css" />
+  <style>
+    :root {
+      --navy: #0d2c54;
+      --sky: #76b4d6;
+      --accent: #d8901f;
+      --bg-soft: #f5f8ff;
+      --text-main: #0d2c54;
+      --text-muted: #5f6d7a;
+      --shadow-soft: 0 18px 35px rgba(13, 44, 84, 0.18);
+    }
+
+    html, body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background: linear-gradient(180deg, #cfe9ff 0%, #f4faff 35%, #fff4e6 100%);
+      background-attachment: fixed;
+      scroll-behavior: smooth;
+    }
+
+    .terms-hero {
+      max-width: 1100px;
+      margin: 120px auto 20px;
+      padding: 0 20px;
+    }
+
+    .terms-header {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 26px 28px;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .terms-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .terms-title span {
+      display: inline-flex;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      align-items: center;
+      justify-content: center;
+      background: rgba(14, 165, 233, 0.15);
+      color: #0ea5e9;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .terms-title svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .terms-meta {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .terms-wrap {
+      max-width: 1100px;
+      margin: 24px auto 80px;
+      padding: 0 20px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .terms-shell {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 20px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+      display: grid;
+      gap: 16px;
+    }
+
+    .terms-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 20px 22px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      box-shadow: 0 14px 26px rgba(15, 23, 42, 0.08);
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.7s ease-out;
+    }
+
+    .terms-card:nth-of-type(4n + 1) {
+      background: #f0f7ff;
+      border-color: rgba(59, 130, 246, 0.25);
+    }
+
+    .terms-card:nth-of-type(4n + 2) {
+      background: #fff7e6;
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .terms-card:nth-of-type(4n + 3) {
+      background: #f1f9f4;
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .terms-card:nth-of-type(4n + 4) {
+      background: #f6f2ff;
+      border-color: rgba(139, 92, 246, 0.3);
+    }
+
+    .terms-card.highlight {
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      background: #fff3d6;
+    }
+
+    .terms-card h3 {
+      font-size: 1.1rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .terms-card p {
+      color: #4b5563;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .terms-card ul {
+      margin: 0;
+      padding-left: 18px;
+      color: #4b5563;
+      line-height: 1.7;
+    }
+
+    .terms-card li {
+      margin-bottom: 6px;
+    }
+
+    .terms-note {
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="nav-left">
+        <img src="airceleo-logo.png" alt="Airceleo logo" class="nav-logo" />
+        <div class="nav-brand-text">
+          <span class="brand-name">Airceleo</span>
+          <span class="brand-tagline">Moving What Matters</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <div class="nav-dropdown">
+          <a href="how.html" class="nav-dropdown-toggle">How it works <span class="nav-caret">v</span></a>
+          <div class="nav-dropdown-menu">
+            <a href="sender.html">
+              <span class="nav-dd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 7l9-4 9 4-9 4-9-4z"></path>
+                  <path d="M3 7v10l9 4 9-4V7"></path>
+                  <path d="M12 11v10"></path>
+                </svg>
+              </span>
+              <span class="nav-dd-text">
+                <strong>For Senders</strong>
+                <span>Send personal items with travelers already heading your way.</span>
+              </span>
+            </a>
+            <a href="travler.html">
+              <span class="nav-dd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2v20"></path>
+                  <path d="M17 7h-7a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H7"></path>
+                </svg>
+              </span>
+              <span class="nav-dd-text">
+                <strong>For Travelers</strong>
+                <span>Use your extra luggage space to earn on trips you're already taking.</span>
+              </span>
+            </a>
+            <a href="safety.html">
+              <span class="nav-dd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 3l8 3v6c0 4.5-3.2 8.6-8 10-4.8-1.4-8-5.5-8-10V6l8-3z"></path>
+                </svg>
+              </span>
+              <span class="nav-dd-text">
+                <strong>Safety &amp; Security</strong>
+                <span>Clarity, choice, and transparency at every step.</span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <a href="who.html">Who it's for</a>
+        <a href="why.html">Why Airceleo</a>
+        <a href="vision.html">Our vision</a>
+      </nav>
+
+      <a href="comingsoon.html" class="nav-cta">Join the movement</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links-mobile" id="mobile-menu">
+        <a href="how.html">How it works</a>
+        <a href="sender.html">For Senders</a>
+        <a href="travler.html">For Travelers</a>
+        <a href="safety.html">Safety &amp; Security</a>
+        <a href="who.html">Who it's for</a>
+        <a href="why.html">Why Airceleo</a>
+        <a href="vision.html">Our vision</a>
+        <a href="comingsoon.html">Join the movement</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="terms-hero">
+      <div class="terms-header">
+        <div class="terms-title">
+          <span aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path>
+              <path d="M14 2v6h6"></path>
+              <path d="M9 13h6"></path>
+              <path d="M9 17h6"></path>
+              <path d="M9 9h2"></path>
+            </svg>
+          </span>
+          Terms and Conditions
+        </div>
+        <div class="terms-meta">
+          Airceleo <br />
+          Last Updated: [01-11-2026]
+        </div>
+      </div>
+    </section>
+
+    <section class="terms-wrap">
+      <div class="terms-shell">
+      <div class="terms-card">
+        <p>
+          These Terms and Conditions ("Terms") govern access to and use of the Airceleo platform, including the website,
+          mobile applications, and related services (collectively, the "Platform"), operated by Airceleo Private Limited
+          ("Airceleo," "Company," "we," "us," or "our").
+        </p>
+        <p class="terms-note">
+          By accessing or using the Platform, you acknowledge that you have read, understood, and agree to be bound by
+          these Terms without limitation or qualification.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>1. Nature of the Platform</h3>
+        <p>
+          Airceleo is a technology platform that facilitates personal item coordination between independent users.
+          Airceleo does not provide delivery, courier, logistics, freight forwarding, transportation, or customs services.
+        </p>
+        <ul>
+          <li>Does not take possession, custody, or control of any item</li>
+          <li>Does not inspect, package, store, or transport items</li>
+          <li>Does not act as a carrier, bailee, agent, customs broker, or logistics provider</li>
+          <li>Does not guarantee delivery, timing, condition, legality, or customs clearance</li>
+        </ul>
+        <p>All arrangements are peer-to-peer, voluntary, and entered into independently by users.</p>
+      </div>
+
+      <div class="terms-card highlight">
+        <h3>2. No Fiduciary Relationship</h3>
+        <p>
+          Airceleo does not owe any fiduciary duty, duty of care, or duty of loyalty to any user. No relationship of trust,
+          confidence, or reliance is created by use of the Platform.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>3. Eligibility and Account Registration</h3>
+        <p>You must be at least 18 years of age and legally competent to enter into binding agreements to use the Platform.</p>
+        <ul>
+          <li>Provide accurate, current, and complete information</li>
+          <li>Maintain confidentiality of your account credentials</li>
+          <li>Be responsible for all activities conducted through your account</li>
+          <li>Notify Airceleo immediately of unauthorized access</li>
+        </ul>
+        <p>Airceleo may suspend or terminate accounts at its sole discretion.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>4. Identity Verification</h3>
+        <p><strong>4.1 Use of Third-Party Verification Services</strong></p>
+        <p>
+          Airceleo uses third-party identity verification providers, including Persona, to conduct background and identity
+          verification of users. By using the Platform, you expressly consent to:
+        </p>
+        <ul>
+          <li>The collection, processing, and verification of your identity information</li>
+          <li>The sharing of such information with Persona and other verification service providers</li>
+          <li>Verification checks conducted in accordance with applicable laws and Persona's processes</li>
+        </ul>
+        <p><strong>4.2 Scope and Limitations of Verification</strong></p>
+        <ul>
+          <li>Is performed solely to confirm user identity</li>
+          <li>Does not constitute background screening, criminal checks, or character validation</li>
+          <li>Does not guarantee user behavior, trustworthiness, legality, or compliance</li>
+        </ul>
+        <p>
+          Airceleo does not independently verify or audit Persona's verification outcomes and does not assume responsibility
+          for inaccuracies, errors, or omissions in third-party verification results.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>5. User Roles</h3>
+        <ul>
+          <li>Sender: a user requesting another user to carry an item</li>
+          <li>Traveler: a user who independently agrees to carry an item while already traveling</li>
+        </ul>
+        <p>Users may act in both roles at different times.</p>
+        <p>
+          Travelers act in a personal, non-professional capacity and receive a gratuity agreed directly with the Sender.
+          Travelers are not employees, agents, contractors, or representatives of Airceleo.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>6. User Declarations and Responsibilities</h3>
+        <p><strong>6.1 Sender Responsibilities</strong></p>
+        <ul>
+          <li>Items are lawful and permitted under applicable laws</li>
+          <li>Item descriptions and declared values are accurate</li>
+          <li>Declared value does not exceed USD 1,000</li>
+          <li>Items do not include prohibited items</li>
+        </ul>
+        <p><strong>6.2 Traveler Responsibilities</strong></p>
+        <ul>
+          <li>Acceptance of arrangements is voluntary</li>
+          <li>Travelers independently decide whether and how to declare items at customs</li>
+          <li>Travelers are solely responsible for compliance with customs, aviation, and border regulations</li>
+        </ul>
+        <p>Airceleo does not verify item legality, contents, value, or declarations.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>7. Prohibited Items</h3>
+        <ul>
+          <li>Passports, visas, national IDs, legal or government-issued documents</li>
+          <li>Illegal, restricted, or prohibited items</li>
+          <li>Hazardous, perishable, or dangerous materials</li>
+          <li>Controlled substances, weapons, explosives, currency, or bearer instruments</li>
+        </ul>
+        <p>Airceleo may remove listings and suspend users for violations.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>8. Payments and Platform Fees</h3>
+        <p><strong>8.1 Payment Structure</strong></p>
+        <p>
+          Senders pay the Traveler gratuity (user-to-user, agreed independently) and the Airceleo platform coordination fee.
+          Airceleo facilitates payment processing and temporarily holds the Traveler gratuity in a pending state.
+        </p>
+        <p><strong>8.2 Gratuity Release</strong></p>
+        <ul>
+          <li>When the Sender marks the arrangement as Completed</li>
+          <li>Automatically after a predefined time window if no action is taken</li>
+        </ul>
+        <p>
+          Arrangement completion is a platform status action only and does not verify delivery, item condition, or performance.
+        </p>
+        <p><strong>8.3 Refunds</strong></p>
+        <p>
+          Airceleo may, at its sole discretion, refund the platform coordination fee as a goodwill gesture.
+          Airceleo does not compensate for lost or damaged items. Refunds do not imply liability or admission of fault.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>9. No Insurance; No Guarantees</h3>
+        <ul>
+          <li>No insurance coverage</li>
+          <li>No loss or damage compensation</li>
+          <li>No delivery guarantees</li>
+          <li>No customs or regulatory assistance</li>
+        </ul>
+        <p>Users assume all risks associated with arrangements.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>10. Assumption of Risk</h3>
+        <p>
+          Users acknowledge that coordinating with other users involves inherent risks, including loss, damage, delay,
+          seizure, misdelivery, fraud, or legal consequences. By using the Platform, users knowingly and voluntarily assume
+          all such risks.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>11. Optional Tools</h3>
+        <p>
+          Airceleo may offer optional tools such as chat, recipient reference photos, or handoff codes. Use of these tools
+          is voluntary. Airceleo does not verify accuracy, enforce usage, or guarantee outcomes.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>12. No Reliance</h3>
+        <p>
+          Users acknowledge that they do not rely on any representation or assurance by Airceleo regarding legality, safety,
+          delivery, or outcomes. Decisions are made independently at the user's sole discretion.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>13. Independent Users; No Agency</h3>
+        <p>
+          Nothing in these Terms creates an employment, agency, partnership, or joint venture relationship. Users act
+          independently and solely on their own behalf.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>14. Regulatory Compliance</h3>
+        <p>
+          Airceleo may modify, restrict, suspend, or discontinue services to comply with legal or regulatory requirements
+          without liability.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>15. Force Majeure</h3>
+        <p>
+          Airceleo is not liable for failure or delay caused by events beyond reasonable control, including natural
+          disasters, pandemics, strikes, airport closures, governmental actions, or changes in law.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>16. Limitation of Liability</h3>
+        <ul>
+          <li>Airceleo is not liable for loss, damage, seizure, delay, or user misconduct</li>
+          <li>Airceleo's total liability shall not exceed the platform coordination fee paid</li>
+        </ul>
+        <p>Airceleo shall not be liable for indirect, incidental, consequential, punitive, or exemplary damages.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>17. Indemnification</h3>
+        <ul>
+          <li>Item contents or legality</li>
+          <li>Customs or regulatory actions</li>
+          <li>Breach of these Terms</li>
+          <li>Interactions with other users</li>
+        </ul>
+        <p>Users agree to indemnify and hold harmless Airceleo from claims arising from the above.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>18. Suspension and Termination</h3>
+        <p>Airceleo may suspend or permanently terminate accounts without explanation at its sole discretion.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>19. Class Action Waiver</h3>
+        <p>
+          To the fullest extent permitted by law, disputes must be brought individually and not as part of any class,
+          collective, or representative action.
+        </p>
+      </div>
+
+      <div class="terms-card">
+        <h3>20. Governing Law and Arbitration</h3>
+        <p>These Terms are governed by the laws of India.</p>
+        <p>
+          All disputes shall be resolved by arbitration administered by the Mumbai Centre for International Arbitration
+          (MCIA).
+        </p>
+        <ul>
+          <li>Seat of arbitration: Mumbai, India</li>
+          <li>Language: English</li>
+          <li>Arbitration may be conducted online, unless otherwise directed</li>
+        </ul>
+        <p>Courts in Mumbai have exclusive jurisdiction for interim or enforcement matters.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>21. Assignment</h3>
+        <p>Airceleo may assign its rights and obligations without restriction. Users may not assign without prior written consent.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>22. Waiver</h3>
+        <p>Failure to enforce any provision does not constitute a waiver.</p>
+      </div>
+
+      <div class="terms-card">
+        <h3>23. Entire Agreement and Survival</h3>
+        <p>
+          These Terms constitute the entire agreement and supersede all prior understandings. Provisions relating to
+          liability, indemnification, arbitration, governing law, assumption of risk, and identity verification survive
+          termination.
+        </p>
+      </div>
+
+      <div class="terms-card highlight">
+        <h3>24. Contact Information</h3>
+        <p>Airceleo </p>
+        <p>Email: support@airceleo.com</p>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="site-mega-footer">
+    <div class="site-mega-wrap">
+      <div class="site-mega-brand">
+        <h2>Airceleo</h2>
+        <p>Moving What Matters</p>
+      </div>
+      <div class="site-mega-col">
+        <h3>Airceleo</h3>
+        <a class="site-footer-btn" href="who.html">Who it's for</a>
+        <a class="site-footer-btn" href="why.html">Why Airceleo</a>
+        <a class="site-footer-btn" href="vision.html">Our vision</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Quick Links</h3>
+        <a class="site-footer-btn" href="how.html">How it works</a>
+        <a class="site-footer-btn" href="sender.html">For Senders</a>
+        <a class="site-footer-btn" href="travler.html">For Travelers</a>
+      </div>
+      <div class="site-mega-col">
+        <h3>Legal</h3>
+        <a class="site-footer-btn" href="terms.html">Terms &amp; Conditions</a>
+        <a class="site-footer-btn" href="privacy.html">Privacy Policy</a>
+        <a class="site-footer-btn" href="refund.html">Refund Policy</a>
+</div>
+      <div class="site-mega-col">
+        <h3>Contact</h3>
+        <button class="site-footer-btn" type="button">contact@airceleo.com</button>
+      </div>
+    </div>
+    <div class="site-mega-bottom">
+      <span>&copy; 2026 Airceleo. All rights reserved.</span>
+    </div>
+  </section>
+
+  <script src="airceleo.js"></script>
+</body>
+</html>
+
+
+
+
+
